@@ -1,0 +1,12 @@
+[
+  {"icon":"🌱","name":"Hybrid Wheat Seeds (10 kg)","type":"Seeds","description":"High-yield, rust-tolerant wheat seed suitable for rabi sowing. (Sample listing)","price":"₹ 950"},
+  {"icon":"🌾","name":"Paddy Seeds (5 kg)","type":"Seeds","description":"Certified paddy seed for kharif season. (Sample listing)","price":"₹ 620"},
+  {"icon":"🧪","name":"Urea (45 kg bag)","type":"Fertilizer","description":"Nitrogen fertilizer for top dressing; apply on soil-test advice. (Sample listing)","price":"Govt. controlled price"},
+  {"icon":"🧪","name":"DAP (50 kg bag)","type":"Fertilizer","description":"Phosphorus and nitrogen source used at sowing. (Sample listing)","price":"Govt. controlled price"},
+  {"icon":"🍂","name":"Vermicompost (25 kg)","type":"Fertilizer","description":"Organic compost to improve soil structure and fertility. (Sample listing)","price":"₹ 300"},
+  {"icon":"🚜","name":"Tractor with Rotavator","type":"Hire Tools","description":"Land preparation and tilling, available per hour. (Sample listing)","price":"₹ 700 / hour","location":"Contact local custom hiring centre"},
+  {"icon":"💦","name":"Power Sprayer","type":"Hire Tools","description":"Knapsack/power sprayer for pesticide and foliar spray. (Sample listing)","price":"₹ 250 / day","location":"Contact local custom hiring centre"},
+  {"icon":"🌾","name":"Combine Harvester","type":"Hire Tools","description":"Harvesting for wheat and paddy, charged per acre. (Sample listing)","price":"₹ 1,500 / acre","location":"Contact local custom hiring centre"},
+  {"icon":"🔧","name":"Drip Irrigation Kit (1 acre)","type":"Equipment","description":"Water-saving drip system; subsidy may be available under PMKSY. (Sample listing)","price":"₹ 25,000 approx."},
+  {"icon":"⚙️","name":"Hand Weeder","type":"Equipment","description":"Lightweight manual weeding tool for small farms. (Sample listing)","price":"₹ 350"}
+]

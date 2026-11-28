@@ -1,0 +1,9 @@
+@media (max-width: 800px) {
+  .nav-toggle { display: block; }
+  .nav-links { display: none; width: 100%; flex-direction: column; }
+  .nav-links.open { display: flex; }
+  .nav-inner { flex-wrap: wrap; }
+  .hero h1 { font-size: 1.7rem; }
+  .msg { max-width: 94%; }
+  .toolbar select { width: 100%; }
+}

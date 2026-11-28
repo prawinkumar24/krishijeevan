@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Farming Assistant – KrishiJeevan</title>
+  <link rel="stylesheet" href="../STYLES/global.css">
+  <link rel="stylesheet" href="../STYLES/components.css">
+  <link rel="stylesheet" href="../STYLES/responsive.css">
+</head>
+<body data-root="../">
+  <div id="navbar"></div>
+  <main class="container">
+    <h1 class="page-title">🤖 AI Farming Assistant</h1>
+    <p class="page-sub">Ask about crops, pests, irrigation, fertilizer or weather. You can write in Hindi or English.</p>
+
+    <div class="btn-row">
+      <button class="btn secondary" data-q="When should I sow wheat in Uttar Pradesh?">Wheat sowing time</button>
+      <button class="btn secondary" data-q="How do I reduce water use in paddy?">Save water in paddy</button>
+      <button class="btn secondary" data-q="धान में कीट नियंत्रण के सुरक्षित तरीके बताइए">धान कीट नियंत्रण</button>
+    </div>
+
+    <div id="chatBox" class="chat-box"></div>
+    <form id="chatForm" class="chat-input">
+      <input id="chatInput" placeholder="Type your question…" autocomplete="off" aria-label="Message">
+      <button class="btn" type="submit">Send</button>
+    </form>
+  </main>
+  <div id="footer"></div>
+  <script src="../SCRIPTS/main.js"></script>
+  <script src="../SCRIPTS/api.js"></script>
+  <script src="../SCRIPTS/ai-assistant.js"></script>
+</body>
+</html>

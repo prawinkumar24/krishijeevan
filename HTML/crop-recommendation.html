@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crop Recommendation – KrishiJeevan</title>
+  <link rel="stylesheet" href="../STYLES/global.css">
+  <link rel="stylesheet" href="../STYLES/components.css">
+  <link rel="stylesheet" href="../STYLES/responsive.css">
+</head>
+<body data-root="../">
+  <div id="navbar"></div>
+  <main class="container">
+    <h1 class="page-title">🌱 Crop Recommendation</h1>
+    <p class="page-sub">Tell us about your land. We combine it with live weather and AI to suggest suitable crops.</p>
+
+    <form id="recForm" class="card">
+      <div class="form-grid">
+        <div><label for="location">Location / City *</label><input id="location" placeholder="e.g. Lucknow" required></div>
+        <div>
+          <label for="season">Season</label>
+          <select id="season">
+            <option value="">Select</option>
+            <option>Kharif (Jun–Oct)</option><option>Rabi (Nov–Mar)</option><option>Zaid (Mar–Jun)</option>
+          </select>
+        </div>
+        <div>
+          <label for="soil">Soil type</label>
+          <select id="soil">
+            <option value="">Not sure</option>
+            <option>Alluvial</option><option>Black (Regur)</option><option>Red</option>
+            <option>Sandy</option><option>Clay</option><option>Loamy</option>
+          </select>
+        </div>
+        <div>
+          <label for="water">Water availability</label>
+          <select id="water">
+            <option value="">Select</option>
+            <option>Rain-fed only</option><option>Canal</option><option>Tube well / borewell</option><option>Drip / sprinkler</option>
+          </select>
+        </div>
+        <div><label for="area">Land area</label><input id="area" placeholder="e.g. 2 acres"></div>
+      </div>
+      <div style="margin-top:.9rem">
+        <label for="notes">Anything else? (previous crop, budget, market…)</label>
+        <textarea id="notes"></textarea>
+      </div>
+      <div class="btn-row"><button type="submit" class="btn">Get Recommendation</button></div>
+    </form>
+
+    <div id="recOut" class="hidden"></div>
+    <p class="disclaimer">Recommendations are AI-generated guidance. Verify with your local KVK or agriculture officer.</p>
+  </main>
+  <div id="footer"></div>
+  <script src="../SCRIPTS/main.js"></script>
+  <script src="../SCRIPTS/api.js"></script>
+  <script src="../SCRIPTS/crop-recommendation.js"></script>
+</body>
+</html>

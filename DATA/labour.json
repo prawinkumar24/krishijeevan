@@ -1,0 +1,7 @@
+[
+  {"icon":"👷","name":"Sowing & Transplanting Team","type":"Sowing","description":"Group of 8 workers experienced in paddy transplanting. (Sample listing)","price":"₹ 400 / worker / day","location":"Sample village, Uttar Pradesh"},
+  {"icon":"👷","name":"Weeding Workers","type":"Weeding","description":"Manual weeding for vegetable and cereal fields. (Sample listing)","price":"₹ 350 / worker / day","location":"Sample village, Uttar Pradesh"},
+  {"icon":"🌾","name":"Harvesting Crew","type":"Harvesting","description":"Crew for wheat, paddy and sugarcane harvesting. (Sample listing)","price":"₹ 450 / worker / day","location":"Sample block, Uttar Pradesh"},
+  {"icon":"🚛","name":"Loading & Transport Helpers","type":"Post-harvest","description":"Loading, bagging and mandi transport support. (Sample listing)","price":"₹ 400 / worker / day","location":"Sample mandi, Uttar Pradesh"},
+  {"icon":"💦","name":"Spraying Operator","type":"Spraying","description":"Trained operator for safe pesticide and fertilizer spraying. (Sample listing)","price":"₹ 500 / day","location":"Sample village, Uttar Pradesh"}
+]

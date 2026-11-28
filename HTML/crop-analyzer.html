@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Crop Analyzer – KrishiJeevan</title>
+  <link rel="stylesheet" href="../STYLES/global.css">
+  <link rel="stylesheet" href="../STYLES/components.css">
+  <link rel="stylesheet" href="../STYLES/responsive.css">
+</head>
+<body data-root="../">
+  <div id="navbar"></div>
+  <main class="container">
+    <h1 class="page-title">📷 Crop Analyzer</h1>
+    <p class="page-sub">Capture a photo with your camera or upload one from the gallery, then ask the AI for guidance.</p>
+
+    <div class="camera-wrap">
+      <div class="card">
+        <h3>1. Camera</h3>
+        <video id="video" class="hidden" autoplay playsinline muted></video>
+        <div class="btn-row">
+          <button class="btn secondary" id="startCam">Start camera</button>
+          <button class="btn" id="snapBtn" disabled>Capture</button>
+          <button class="btn secondary" id="stopCam" disabled>Stop</button>
+        </div>
+        <h3 style="margin-top:.8rem">…or upload</h3>
+        <input type="file" id="fileInput" accept="image/*">
+      </div>
+
+      <div class="card">
+        <h3>2. Preview &amp; analyze</h3>
+        <img id="preview" class="hidden" alt="Selected crop image">
+        <canvas id="canvas" class="hidden"></canvas>
+        <div style="margin-top:.8rem">
+          <label for="question">Question (optional)</label>
+          <input id="question" placeholder="e.g. Why are the leaves turning yellow?">
+        </div>
+        <div class="btn-row"><button class="btn" id="analyzeBtn" disabled>Analyze image</button></div>
+      </div>
+    </div>
+
+    <div id="analyzeOut" class="hidden"></div>
+  </main>
+  <div id="footer"></div>
+  <script src="../SCRIPTS/main.js"></script>
+  <script src="../SCRIPTS/api.js"></script>
+  <script src="../SCRIPTS/camera.js"></script>
+</body>
+</html>
